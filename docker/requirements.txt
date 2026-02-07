@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+prometheus-client
+joblib
+numpy
+pandas
+scikit-learn
